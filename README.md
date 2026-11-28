@@ -1,6 +1,6 @@
 # Arsyadi Indra
 
-Informatics student at UPN Veteran Yogyakarta (Class of 2024). Software engineer focused on AI agent orchestration, applied cryptography, and systems design. Building products at [LangitKode](https://github.com/langitkode) ([dev.langitkode.id](https://dev.langitkode.id)) and personal lab at [lab.indraprhmbd.my.id](https://lab.indraprhmbd.my.id).
+Informatics student at UPN Veteran Yogyakarta (Class of 2024). Software engineer focused on AI agent orchestration, applied cryptography, and systems design. Building products at [LangitKode](https://github.com/langitkode) ([langitkode.id](https://langitkode.id)) and personal lab at [lab.indraprhmbd.my.id](https://lab.indraprhmbd.my.id).
 
 [![Personal Lab](https://img.shields.io/badge/Lab-lab.indraprhmbd.my.id-18181b?style=flat-square&logo=googlechrome&logoColor=white)](https://lab.indraprhmbd.my.id)
 [![Email](https://img.shields.io/badge/Email-indraprhmbd@gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white)](mailto:indraprhmbd@gmail.com)
