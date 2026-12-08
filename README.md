@@ -1,8 +1,8 @@
 # Arsyadi Indra
 
-Informatics student at UPN Veteran Yogyakarta (Class of 2024). Software engineer focused on AI agent orchestration, applied cryptography, and systems design. Building products at [LangitKode](https://github.com/langitkode) ([langitkode.id](https://langitkode.id)) and personal lab at [lab.indraprhmbd.my.id](https://lab.indraprhmbd.my.id).
+Informatics student at UPN Veteran Yogyakarta (Class of 2024). I build web applications end to end: React and Next.js interfaces, TypeScript and PostgreSQL services, and AI agent backends in Python and Go. I ship and maintain the products listed below under [LangitKode](https://langitkode.id).
 
-[![Personal Lab](https://img.shields.io/badge/Lab-lab.indraprhmbd.my.id-18181b?style=flat-square&logo=googlechrome&logoColor=white)](https://lab.indraprhmbd.my.id)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arsyadi_Indra-18181b?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/arsyadi-indra-hasan-prihambada-991768392/)
 [![Email](https://img.shields.io/badge/Email-indraprhmbd@gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white)](mailto:indraprhmbd@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-indraprhmbd-18181b?style=flat-square&logo=github&logoColor=white)](https://github.com/indraprhmbd)
 [![GitHub Alter](https://img.shields.io/badge/Alter-langitkode-18181b?style=flat-square&logo=github&logoColor=white)](https://github.com/langitkode)
@@ -10,9 +10,9 @@ Informatics student at UPN Veteran Yogyakarta (Class of 2024). Software engineer
 
 ## Focus Areas
 
-- Autonomous coding agents, agent client protocols (ACP), and agent orchestration
-- Modern web architectures, offline-first applications, and developer productivity tooling
-- Applied cryptography, encrypted vaults, and privacy-first local tools
+- Agent tooling: Agent Client Protocol (ACP), tool calling, and single-binary agent loops
+- Web products: React and Next.js interfaces, TypeScript services, and PostgreSQL data models
+- Applied cryptography and local-first tools: encrypted vaults, offline storage, and embedded telemetry
 
 ## Tech Stack
 
@@ -43,13 +43,14 @@ Informatics student at UPN Veteran Yogyakarta (Class of 2024). Software engineer
 [![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs&logoColor=5FA04E)](https://nodejs.org/)
 [![Hono](https://img.shields.io/badge/Hono-18181b?style=flat-square&logo=hono&logoColor=E36002)](https://hono.dev/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-18181b?style=flat-square&logo=fastapi&logoColor=009688)](https://fastapi.tiangolo.com/)
-[![Express](https://img.shields.io/badge/Express-18181b?style=flat-square&logo=express&logoColor=white)](https://expressjs.com/)
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-18181b?style=flat-square&logo=cloudflare&logoColor=F38020)](https://workers.cloudflare.com/)
 
 ### Databases & ORMs
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql&logoColor=4169E1)](https://www.postgresql.org/)
+[![MySQL](https://img.shields.io/badge/MySQL-18181b?style=flat-square&logo=mysql&logoColor=4479A1)](https://www.mysql.com/)
 [![Supabase](https://img.shields.io/badge/Supabase-18181b?style=flat-square&logo=supabase&logoColor=3ECF8E)](https://supabase.com/)
 [![SQLite](https://img.shields.io/badge/SQLite-18181b?style=flat-square&logo=sqlite&logoColor=003B57)](https://www.sqlite.org/)
+[![Redis](https://img.shields.io/badge/Redis-18181b?style=flat-square&logo=redis&logoColor=DC382D)](https://redis.io/)
 [![Cloudflare D1](https://img.shields.io/badge/Cloudflare_D1-18181b?style=flat-square&logo=cloudflare&logoColor=F38020)](https://developers.cloudflare.com/d1/)
 [![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-18181b?style=flat-square&logo=drizzle&logoColor=C5F74F)](https://orm.drizzle.team/)
 [![Prisma](https://img.shields.io/badge/Prisma-18181b?style=flat-square&logo=prisma&logoColor=white)](https://www.prisma.io/)
@@ -64,22 +65,24 @@ Informatics student at UPN Veteran Yogyakarta (Class of 2024). Software engineer
 [![Postman](https://img.shields.io/badge/Postman-18181b?style=flat-square&logo=postman&logoColor=FF6C37)](https://www.postman.com/)
 
 ### Systems & Architecture
-- Agent Client Protocol (ACP), tool calling, and autonomous coding loops
-- Applied cryptography: AES-256-GCM symmetric encryption, PBKDF2 key derivation, and RSA
-- Offline-first architecture with local cache synchronisation
-- Hybrid recall search: SQLite FTS5 full-text search and Reciprocal Rank Fusion (RRF)
-- Embedded systems: ESP32 microcontrollers, hardware sensors, and IoT telemetry
+- Agent Client Protocol (ACP), tool calling, and single-binary agent loops with SQLite persistence
+- Applied cryptography: AES-256-GCM envelope encryption, PBKDF2 key derivation, and RSA
+- Offline-first apps with IndexedDB and Dexie local persistence
+- Hybrid recall: SQLite FTS5 keyword search and cosine vectors fused with Reciprocal Rank Fusion
+- Multi-tenant data isolation with PostgreSQL row-level security
+- Embedded systems: ESP32 microcontrollers, sensors, and IoT telemetry
 
 ## Featured Projects
 
 | Project | Tech Stack | Description | Live / Source |
 | :--- | :--- | :--- | :--- |
-| **krs-an** | TypeScript, Next.js | Course schedule planner preventing time conflicts for university students in Indonesia | [krsan.web.id](https://krsan.web.id) |
+| **krs-an** | TypeScript, Next.js, Convex | Course schedule planner preventing time conflicts for university students in Indonesia | [krsan.web.id](https://krsan.web.id) |
 | **stzen** | Cloudflare Workers, Hono, React, Supabase | Credential storefront for digital goods with AES-256-GCM encrypted vault | [stzen.web.id](https://stzen.web.id) |
-| **RuangTuru** | TypeScript, Vite | Offline gamified sleep tracking companion and room progression app | [turu.langitkode.my.id](https://turu.langitkode.my.id) |
-| **cokuy-GO** / **cokuy-CF** | Go, SQLite / CF Workers, D1 | Persistent Telegram agent with hybrid recall memory and task tracking | [indraprhmbd/cokuy-GO](https://github.com/indraprhmbd/cokuy-GO) |
-| **PJ** | PowerShell | Minimalist CLI project launcher with custom paths and one-stroke shortcuts | [pj.indraprhmbd.my.id](https://pj.indraprhmbd.my.id) |
-| **Lokki** | Java, Swing | Offline desktop password manager secured with AES-256-GCM encryption | [indraprhmbd/Lokki](https://github.com/indraprhmbd/Lokki) |
+| **HRIS Cloud** | Next.js, FastAPI, Supabase, LangGraph | Multi-tenant HR platform with AI CV scoring and PostgreSQL row-level security | [hris-cloud.vercel.app](https://hris-cloud.vercel.app) |
+| **Veternity Beraksi 2026** | Next.js 16, Drizzle, Neon PostgreSQL | Competition platform used by 100 teams from 50+ institutions | Private |
+| **RuangTuru** | TypeScript, Vite, Dexie | Offline gamified sleep tracking companion and room progression app | [turu.langitkode.my.id](https://turu.langitkode.my.id) |
+| **cokuy-GO** / **cokuy-CF** | Go, SQLite / CF Workers, D1 | Persistent Telegram agent with hybrid FTS5 and vector recall | [indraprhmbd/cokuy-GO](https://github.com/indraprhmbd/cokuy-GO) |
+| **Lokki** | Java, Swing | Offline desktop password manager with AES-256-GCM envelope encryption | [indraprhmbd/Lokki](https://github.com/indraprhmbd/Lokki) |
 
 ## GitHub Activity
 
@@ -87,10 +90,12 @@ Informatics student at UPN Veteran Yogyakarta (Class of 2024). Software engineer
 
 | Metric | indraprhmbd (Main) | langitkode (Alter) | Combined Impact |
 | :--- | :--- | :--- | :--- |
-| Public Repositories | 38 | 17 | 55 |
-| Commits (Past Year) | 898+ | 161+ | 1,050+ |
-| Pull Requests | 10 | 12 | 22 |
-| Primary Scope | Systems, Tooling, Core Dev | Products, SaaS, AI Lab | Full Lifecycle |
+| Public Repositories | 39 | 17 | 56 |
+| Commits (Past Year) | 1,299 | 305 | 1,604 |
+| Pull Requests | 34 | 12 | 46 |
+| Primary Scope | Systems, Agent Tooling, Core Dev | Products, SaaS, Site Factory | Full Lifecycle |
+
+<sub>Counts as of December 2026.</sub>
 
 ### indraprhmbd
 
